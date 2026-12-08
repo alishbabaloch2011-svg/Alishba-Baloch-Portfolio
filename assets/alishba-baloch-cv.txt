@@ -1,0 +1,52 @@
+ALISHBA BALOCH
+Aspiring AI Engineer | BS Artificial Intelligence Student
+
+EDUCATION
+BS Artificial Intelligence
+Bahauddin Zakariya University (BZU)
+2025–2029
+
+PROFILE
+Artificial Intelligence student interested in AI, machine learning, Python, C++, data structures and algorithms, software development, AI chatbots, and Retrieval-Augmented Generation (RAG). Focused on building practical skills through coursework and projects.
+
+TECHNICAL AREAS
+Programming: Python, C++
+Artificial Intelligence and Machine Learning
+Data Structures and Algorithms
+Object-Oriented Programming
+Database Management Systems
+Computer Networks
+HTML, CSS, JavaScript
+Git and GitHub
+
+PROJECTS
+1. University Student Guidance Chatbot
+AI-powered student guidance chatbot concept using document-based knowledge, RAG, and intelligent responses.
+Technologies: Python, AI, RAG, NLP, Flask.
+
+2. Truth Table Generator
+Python project that generates and analyzes logical truth tables.
+Technologies: Python, Discrete Structures, Boolean Logic.
+
+3. AI FreshGuard
+AI-based product concept for monitoring food freshness and reducing food waste.
+Technologies: Artificial Intelligence, Machine Learning, Innovation.
+
+4. Library Management System
+C++ console application using OOP concepts to add, display, search, issue, and return books.
+Technologies: C++, Classes, Objects, Encapsulation, Constructors, Functions.
+
+5. Student Marks Management System
+Menu-driven C++ program to store and display marks, search marks, find the highest score, and calculate averages.
+Technologies: C++, Arrays, Loops, Conditional Statements, Functions.
+
+CONTACT
+Email: ADD YOUR EMAIL
+LinkedIn: ADD YOUR LINKEDIN URL
+GitHub: https://github.com/alishbabaloch2011-svg
+
+BEFORE SHARING
+- Replace the contact placeholders with your real details.
+- Add only verified certificates, achievements, and experience.
+- Update project descriptions and repository links as your projects evolve.
+- Export this information into a polished PDF CV before sending it to recruiters.
